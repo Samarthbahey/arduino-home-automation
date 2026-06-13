@@ -1,0 +1,17 @@
+.vscode/
+.idea/
+*.orig
+*.rej
+*.bak
+*.tmp
+*.swp
+*.swo
+build/
+out/
+dist/
+*.elf
+*.hex
+*.bin
+*.map
+.DS_Store
+Thumbs.db
